@@ -1,4 +1,9 @@
-## Hi there 👋
+# Hi, I'm Peter Postma 👋
+
+Software Engineer at [iRaiser](https://www.iraiser.com/), specializing in Ruby on Rails.
+
+- 🌐 Website: [pointless.nl](https://pointless.nl/)
+- 💼 LinkedIn: [ppostma](https://www.linkedin.com/in/ppostma/)
 
 <!--
 **ppostma/ppostma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
